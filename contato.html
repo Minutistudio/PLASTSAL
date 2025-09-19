@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+     <link rel="shortcut icon" href="./img/plastsal.png" type="image/x-icon">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plastsal - Contatos</title>
+    <!-- LInk To CSS -->
+    <link rel="stylesheet" href="contato.css" />
+      <link rel="stylesheet" href="form.css" />
+
+    <!-- Box Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header>
+      <div class="nav container">
+        <!-- Logo -->
+        <a href="index.html" class="logo">
+          <img src="./img/plastsal.png" alt="" />
+        </a>
+        <!-- Menu Icon -->
+        <input type="checkbox" name="" id="menu" />
+        <label for="menu"><i class="bx bx-menu" id="menu-icon"></i></label>
+        <!-- Nav List -->
+        <ul class="navbar">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="sobrenos.html">Sobre nós</a></li>
+          <li><a href="produtos.html">Produtos</a></li>
+        
+        </ul>
+        <!-- Log In Button -->
+        <a href="https://api.whatsapp.com/send?phone=5575983136235" class="btn">WhatsApp</a>
+      </div>
+    </header>
+
+ 
+
+    <!-- Home -->
+    <section class="home container" id="home">
+      <div class="home-text">
+        <h1>
+     
+        </h1>
+       
+      </div>
+    </section>
+ 
+<div class="wrapper">
+    <!-- linhas sutis ao fundo -->
+    <div class="bg-lines" aria-hidden="true">
+      <svg viewBox="0 0 1200 800" preserveAspectRatio="none" fill="none">
+        <defs>
+          <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+            <path d="M 60 0 L 0 0 0 60" stroke="#24273a" stroke-width="1" />
+          </pattern>
+        </defs>
+        <rect width="1200" height="800" fill="url(#grid)"/>
+      </svg>
+    </div>
+
+    <div class="grid">
+      <!-- Coluna esquerda -->
+      <section class="lead">
+        <div class="kicker">Vamos conversar</div>
+        <h1 class="title">
+          <span class="accent">Suporte ágil e veloz</span><br>
+          <span class="accent-2">Um time pronto para te atender!</span>
+        </h1>
+        <p class="subtitle">Uma experiência de atendimento única</p>
+
+        <div class="email-card" role="contentinfo" aria-label="Contato por e-mail">
+          <div class="mail-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 2v.01L12 13 4 6.01V6h16ZM4 18V8.236l7.386 6.319a1 1 0 0 0 1.228 0L20 8.236V18H4Z"/></svg>
+          </div>
+          <div class="mail">
+            <small>Nosso Email</small>
+            <a href="mailto:framesmillion@gmail.com">contato@plastsal.com</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Coluna direita: formulário -->
+      <section class="form-card" aria-label="Formulário de contato">
+        <h3 class="form-title">Preencha os campos <span class="rocket"></span></h3>
+        <form id="contactForm" novalidate>
+          <div class="field"><label class="label" for="name">Nome completo:</label>
+            <input class="input" id="name" name="name" type="text" placeholder="Seu nome completo" required minlength="3" />
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label class="label" for="email">Seu Email: </label>
+              <input class="input" id="email" name="email" type="email" placeholder="voce@exemplo.com" required />
+            </div>
+            <div class="field">
+              <label class="label" for="subject">Assunto:</label>
+              <input class="input" id="subject" name="Assunto" type="text" placeholder="Assunto" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="label" for="message">Fale mais sobre como podemos te ajudar:</label>
+            <textarea class="textarea" id="message" name="message" placeholder="Fale um pouco sobre o que você precisa" required minlength="10"></textarea>
+          </div>
+
+          <button class="btn" type="submit" id="submitBtn">Enviar</button>
+          <p class="helper">Campos obrigatórios Preste bastante atenção.</p>
+        </form>
+      </section>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Mensagem enviada! Entraremos em contato em breve.</div>
+
+
+
+
+
+
+    <!-- Footer -->
+    <section class="footer">
+      <div class="footer-container container">
+        <div class="footer-logo">
+          <img src="./img/plastsal-marca-branca.png" alt="Logo da Plastsal" />
+        </div>
+        <div class="footer-box">
+          <h3>Outros Links</h3>
+          <a href="https://api.whatsapp.com/send?phone=5575983136235">Ouvidoria</a>
+          <a href="https://api.whatsapp.com/send?phone=5575983136235">Reclamações</a>
+          <a href="https://api.whatsapp.com/send?phone=5575983136235">Localização</a>
+        </div>
+        <div class="footer-box">
+          <h3>Ajuda</h3>
+          <a href="https://api.whatsapp.com/send?phone=5575983136235">Suporte</a>
+          <a href="https://api.whatsapp.com/send?phone=5575983136235">Garantia</a>
+          <a href="https://api.whatsapp.com/send?phone=5575983136235">Entregas</a>
+        </div>
+        <div class="footer-box">
+          <h3>Contatos</h3>
+          <a href="https://api.whatsapp.com/send?phone=5575983136235">+55 75983136235</a>
+          <a href="https://api.whatsapp.com/send?phone=5575983136235">Contato@plastsal.com</a>
+          <div class="social">
+            <a href="https://www.instagram.com/plast_sal/"><i class="bx bxl-facebook"></i></a>
+      
+            <a href="https://www.instagram.com/plast_sal/"><i class="bx bxl-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Copyright -->
+    <div class="copyright">
+      <p>&#169; Todos os direitos reservados, 2025</p>
+    </div>
+     <script src="form.js"></script>
+  </body>
+</html>
